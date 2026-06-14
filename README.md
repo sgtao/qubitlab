@@ -20,6 +20,11 @@ IBM Qiskit の仕様（ゲート名・ビットオーダー・OpenQASM 3）に�
 > 例: 3量子ビットで `X q[0]` のみ → 測定結果は `001`。
 
 ---
+## デモ
+
+[web app demo](https://sgtao.github.io/qubitlab/)
+
+---
 
 ## モノレポ構成
 
