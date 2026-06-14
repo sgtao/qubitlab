@@ -1,0 +1,10 @@
+{
+  "name": "@qse/qsim",
+  "version": "0.0.1",
+  "description": "Qiskit準拠の量子回路シミュレーションコア（状態ベクトル + QASM3エクスポート）",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  }
+}
