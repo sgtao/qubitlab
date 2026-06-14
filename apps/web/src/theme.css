@@ -1,0 +1,79 @@
+:root {
+  --teal: #0ea5a0;
+  --teal-bright: #14b8b1;
+  --amber: #f59e0b;
+  --blue: #6aa5ff;
+  --radius: 10px;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --sans: "Inter", "Hiragino Kaku Gothic ProN", "Segoe UI", system-ui, sans-serif;
+}
+
+/* ライトテーマ */
+[data-theme="light"] {
+  --bg: #eef1f5;
+  --panel: #ffffff;
+  --screen: #f6f8fb;
+  --ink: #1d2735;
+  --ink-dim: #5a6781;
+  --ink-faint: #93a0b8;
+  --line: #d7dde7;
+  --cell-empty: #eef1f6;
+  --cell-empty-border: #cfd6e2;
+  --chip: #f1f4f9;
+  --chip-border: #d3dae6;
+  --bar-track: #e6eaf1;
+  --shadow: 0 18px 50px rgba(40, 60, 95, 0.14);
+}
+
+/* ダークテーマ */
+[data-theme="dark"] {
+  --bg: #0a0f1c;
+  --panel: #111a2e;
+  --screen: #0e1830;
+  --ink: #d8e1f2;
+  --ink-dim: #8fa0c0;
+  --ink-faint: #5d6f93;
+  --line: #233248;
+  --cell-empty: rgba(11, 18, 33, 0.6);
+  --cell-empty-border: #2c3c58;
+  --chip: #16223a;
+  --chip-border: #2c3c58;
+  --bar-track: #0b1322;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--ink);
+  transition: background 0.25s ease, color 0.25s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+select {
+  font-family: inherit;
+}
+
+code, pre {
+  font-family: var(--mono);
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 4px;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "qubitlab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Qiskit準拠の量子回路エミュレータ（フロント + Pythonバックエンドのモノレポ）",
+  "scripts": {
+    "dev": "pnpm --filter @qse/web dev",
+    "build": "pnpm --filter @qse/web build",
+    "preview": "pnpm --filter @qse/web preview",
+    "api": "cd services/api && uvicorn app.main:app --reload --port 8000"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
