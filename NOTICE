@@ -1,0 +1,21 @@
+QubitLab
+Copyright 2026 sgtao <sg.tao.so@gmail.com>
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+---
+
+This project is inspired by and designed to be interoperable with
+IBM Qiskit (https://www.ibm.com/quantum/qiskit), which is licensed under
+the Apache License, Version 2.0.
+
+QubitLab does NOT bundle or redistribute any Qiskit source code.
+Qiskit and Qiskit Aer are OPTIONAL runtime dependencies that the user
+may install separately (e.g. `uv sync --extra qiskit`). When installed,
+they remain under their own respective licenses.
+
+The gate definitions, bit ordering (little-endian), and OpenQASM 3
+output format in this project follow Qiskit's public specifications
+for interoperability. These are independent implementations and do not
+copy Qiskit's source code.

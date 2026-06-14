@@ -43,7 +43,7 @@ qubitlab/
 ├── services/
 │   └── api/                ← 【バックエンド】FastAPI（Python駆動部）
 │       ├── app/main.py         … /run エンドポイント（Qiskit Aer or 自前）
-│       └── requirements.txt
+│       └── pyproject.toml
 └── docs/
     └── ARCHITECTURE.md     ← 設計ドキュメント
 ```
@@ -129,3 +129,11 @@ uv sync --extra qiskit
 ```jsonc
 { "status": "ok", "engine": "qiskit-aer" }  // または "builtin"
 ```
+
+## ライセンス
+
+Apache-2.0
+
+---
+
+🤖 Built with [Claude.ai](https://claude.ai/)

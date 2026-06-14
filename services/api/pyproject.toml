@@ -1,6 +1,6 @@
 [project]
 name = "qubitlab-api"
-version = "1.0.0"
+version = "0.0.1"
 description = "QubitLab バックエンド — OpenQASM3 を受け取り回路を実行する FastAPI サービス"
 requires-python = ">=3.10"
 

@@ -22,7 +22,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-app = FastAPI(title="QubitLab API", version="1.0.0")
+app = FastAPI(title="QubitLab API", version="0.0.1")
 
 # フロント(localhost:5173)からのアクセスを許可
 app.add_middleware(

@@ -1,0 +1,68 @@
+# =============================================================================
+#  QubitLab .gitignore
+#  モノレポ構成: pnpm(JS) + Vite + Python/uv
+#  原則: 生成物・環境依存・秘密情報は除外。ソースと lock ファイルは残す。
+# =============================================================================
+
+# ---- 依存パッケージ ----
+node_modules/
+.pnpm-store/
+
+# 他のパッケージマネージャの lock（このプロジェクトは pnpm を使う）
+package-lock.json
+yarn.lock
+
+# ---- フロントエンド: Vite / ビルド成果物 ----
+dist/
+dist-ssr/
+.vite/
+*.local
+*.tsbuildinfo
+
+# ---- リンタ・テストのキャッシュ (JS) ----
+.eslintcache
+coverage/
+
+# ---- Python: 仮想環境 (uv が作る .venv) ----
+.venv/
+venv/
+env/
+
+# ---- Python: バイトコード・キャッシュ ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+
+# ---- Python: ツールのキャッシュ (pytest / ruff) ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ---- 環境変数・秘密情報 (絶対にコミットしない) ----
+.env
+.env.*
+!.env.example
+
+# ---- エディタ / IDE ----
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# ---- OS が生成するゴミ ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- ログ ----
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# =============================================================================
+#  あえてコミットするもの（無視しない）:
+#    pnpm-lock.yaml      … JS依存のバージョン固定
+#    services/api/uv.lock … Python依存のバージョン固定
+#    *.config.js, pyproject.toml … 設定ファイルはソース扱い
+# =============================================================================
